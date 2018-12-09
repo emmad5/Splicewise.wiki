@@ -7,4 +7,20 @@
 * Users can use a demo login to try the site
 * Users can't access site, except home page, without signing in
 
-### 3.
+### 3. Friending
+* Users can add and remove friends and see their friends while logged in
+* Users can only request payments from friends
+
+### 4. Bills
+* Users can add bills and request payments from friends
+* Users can split bills evenly, on percentages, or based on itemized cost
+* Bills have categories 
+
+### 5. Transaction History
+* Users can view their past bills and payments
+
+### 6. Comments
+* Users can add, edit and delete comments on bills
+
+
+### 7. A Production ReadME
