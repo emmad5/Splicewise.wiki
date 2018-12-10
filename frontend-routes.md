@@ -3,7 +3,8 @@
   * `SessionForm`
 * `/signup` 
   * `UserForm`
-* `/dashboard` profile page
+* `/dashboard`
+  * `UserShow`
   * `BillForm`
 * `/activity`
 * `/friends/:friendId`
