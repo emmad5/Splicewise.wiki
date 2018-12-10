@@ -1,11 +1,11 @@
 * `/` 
   * splash
+  * `SessionForm`
 * `/signup` 
-  * sign up page
-* `/login`
-  * log in page
+  * `UserForm`
 * `/dashboard` profile page
   * `BillForm`
-* `/activity` recent transaction history
-* `/friends/:friendId` friendships page
+* `/activity`
+* `/friends/:friendId`
+  * `BillForm`
 
