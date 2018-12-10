@@ -19,6 +19,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `TotalBalance`
   * `BillsIndex`
 * `/activity`
+  * `BillsIndex`
 * `/friends/:friendId`
   * `BillForm`
 * `/all`
