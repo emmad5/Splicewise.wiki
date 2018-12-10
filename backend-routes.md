@@ -10,7 +10,7 @@
 
 ### `session`
 * `POST api/session/` - logs in user
-* `DELTE api/session/` - logs out user
+* `DELETE api/session/` - logs out user
 
 ### `friendships`
 * `POST api/friendships/` - creates a new friendship
@@ -21,6 +21,9 @@
 * `DELETE api/bills/:billId` - removes a bill
 * `GET api/bills/` - show all bills for user
 * `GET api/bills/:billId` - show page for a bill
+
+### `payments`
+* `POST api/payments/` - creates a payment
 
 ### `comments`
 * `POST api/comments/` - creates a new comment
