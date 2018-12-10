@@ -1,9 +1,9 @@
 * `/` 
- * splash
+  * splash
 * `/signup` 
- * sign up page
+  * sign up page
 * `/login`
- * log in page
+  * log in page
 * `/dashboard` profile page
   * `BillForm`
 * `/activity` recent transaction history
