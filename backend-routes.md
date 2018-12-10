@@ -1,3 +1,7 @@
+## `HTML`
+* `GET` `/` - StaticPagesController#root
+
+
 ## `users`
 * `GET api/users/:userId` - returns a user and associated bills
 * `POST api/users/` - creates new user
