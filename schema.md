@@ -55,7 +55,7 @@ column name|	data type|	details
 `id`|	integer|	not null, primary key	
 `author_id`|	integer|	not null, indexed, foreign key	
 `bill_id`|	integer|	not null, indexed, foreign key	
-`body`|	text		
+`body`|	text	| not null	
 `created_at`|	datetime|	not null	
 `updated_at`|	datetime|	not null	
 
