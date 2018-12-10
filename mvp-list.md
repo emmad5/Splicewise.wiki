@@ -20,7 +20,7 @@
 * Users can view their past bills and payments
 
 ### 6. Comments
-* Users can add, edit and delete comments on bills
+* Users can add and delete comments on bills
 
 
 ### 7. Production ReadME
