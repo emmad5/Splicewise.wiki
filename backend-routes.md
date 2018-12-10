@@ -1,8 +1,8 @@
-# HTML
+## HTML
 * `GET /` - StaticPagesController#root
 
 
-# API Endpoints
+## API Endpoints
 
 ### `users`
 * `GET api/users/:userId` - returns a user and associated bills
