@@ -71,7 +71,12 @@
    },
    ui: {
    },
-   errors: {     
+   errors: {  
+    login: ["Invalid Credentials"],
+    billForm: ["Amount can not be blank"],   
+   },
+   session: { 
+      currentUserId: 2
    }
 }
 ```
