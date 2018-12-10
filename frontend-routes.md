@@ -1,5 +1,7 @@
 * `/` home page
+* `/signup` sign up page
 * `/dashboard` profile page
-* `/activity` transaction history
+  * `BillForm`
+* `/activity` recent transaction history
 * `/friends/:friendId` friendships page
 
