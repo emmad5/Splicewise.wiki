@@ -23,4 +23,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/friends/:friendId`
   * `BillForm`
 * `/all`
-
+  * `BillsIndex
+  * `BillForm`
