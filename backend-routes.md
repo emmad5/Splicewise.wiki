@@ -1,0 +1,22 @@
+## `users`
+* `GET api/users/:userId` - returns a user and associated bills
+* `POST api/users/` - creates new user
+
+## `session`
+* `POST api/session/` - logs in user
+* `DELTE api/session/` - logs out user
+
+## `friendships`
+* `POST api/friendships/` - creates a new friendship
+* `DELETE api/friendships/:friendshipId` - removes a friendship
+
+## `bills`
+* `POST api/bills/` - creates a new bill
+* `DELETE api/bills/:billId` - removes a bill
+* `GET api/bills/` - show all bills for user
+* `GET api/bills/:billId` - show page for a bill
+
+## `comments`
+* `POST api/comments/` - creates a new comment
+* `DELETE api/comments/:commentId` - removes a comment
+* `GET api/comments/` - show all comments for bill
