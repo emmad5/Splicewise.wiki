@@ -4,7 +4,7 @@
        users: {
            2: {
             id: 2,
-            username: 'Leslie,
+            username: 'Leslie',
             image_url: 'www.image.img'
            },
            2: {
