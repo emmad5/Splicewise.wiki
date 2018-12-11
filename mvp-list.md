@@ -10,6 +10,9 @@
 ### 3. Friending
 * Users can add and remove friends and see their friends while logged in
 * Users can only request payments from friends
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 
 ### 4. Bills
 * Users can add bills and request payments from friends
