@@ -21,6 +21,7 @@
 * `DELETE api/bills/:billId` - removes a bill
 * `GET api/bills/` - show all bills for user
 * `GET api/bills/:billId` - show page for a bill
+* `PATCH api/bills/:billId` - update a bill
 
 ### `payments`
 * `POST api/payments/` - creates a payment
