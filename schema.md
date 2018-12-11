@@ -37,6 +37,9 @@ column name|	data type|	details
 `created_at`|	datetime|	not null	
 `updated_at`|	datetime|	not null
 
+* has_one creator
+* has_many payments, comments
+
 ## `payments`
 			
 column name|	data type|	details	
@@ -47,6 +50,8 @@ column name|	data type|	details
 `amount`| decimel | not null		
 `created_at`|	datetime|	not null	
 `updated_at`|	datetime|	not null
+
+* belongs_to bill
 				
 ## `comments`
 		
@@ -60,4 +65,5 @@ column name|	data type|	details
 `updated_at`|	datetime|	not null	
 
 * author_id references users			
-* bill_id references bills	
+* bill_id references bills
+* belongs_to bill	
