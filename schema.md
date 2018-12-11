@@ -51,6 +51,7 @@ column name|	data type|	details
 `user_id`|	integer|	not null, indexed, foreign key	
 `bill_id`|	integer|	not null, indexed, foreign key
 `amount`| decimel | not null		
+`done`| boolean | default false
 `created_at`|	datetime|	not null	
 `updated_at`|	datetime|	not null
 
