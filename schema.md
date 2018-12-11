@@ -52,6 +52,7 @@ column name|	data type|	details
 `created_at`|	datetime|	not null	
 `updated_at`|	datetime|	not null
 
+* bill_id references bills
 * belongs_to bill
 				
 ## `comments`
