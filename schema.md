@@ -17,13 +17,14 @@ column name     | data type | details
 column name|	data type|	details	
 |---|---|---|
 `id`|	integer|	not null, primary key	
-`user_id`	|integer|	not null, indexed, foreign key	
-`friend_id`|	integer|	not null, indexed, foreign key	
+`user1_id`	|integer|	not null, indexed, foreign key	
+`user2_id`|	integer|	not null, indexed, foreign key	
 `created_at`|	datetime|	not null	
 `updated_at`|	datetime| not null	
 			
-* user_id references Users			
-* friend_id references Users			
+* user1_id references Users			
+* user2_id references Users
+* User 2 adds friend, User 1 accepts friendship			
 			
 ## `bills`
 			
