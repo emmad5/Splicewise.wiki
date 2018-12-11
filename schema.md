@@ -9,7 +9,7 @@ column name     | data type | details
 
 * index on username, unique: true		
 * index on session_token, unique: true			
-* has_many friendships, friends(through friendships), created_bills, payments			
+* has_many friendships, friends(through friendships), created_bills, payments, comments			
 			
 ## `friendships`
 		
@@ -68,4 +68,5 @@ column name|	data type|	details
 
 * author_id references users			
 * bill_id references bills
-* belongs_to bill	
+* belongs_to bill
+* belongs_to author	
