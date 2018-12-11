@@ -4,14 +4,12 @@
        users: {
            2: {
             id: 2,
-            username: 'Leslie',
-            email: 'leslie@parks.com',
+            username: 'Leslie,
             image_url: 'www.image.img'
            },
            2: {
             id: 3,
             username: 'Andy',
-            email: 'andy@parks.com',
             image_url: default: 'icon.jpg'
            }
        },
