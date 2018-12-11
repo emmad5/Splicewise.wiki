@@ -25,6 +25,7 @@
 
 ### `payments`
 * `POST api/payments/` - creates a payment
+* `PATCH api/payments/:paymentId` - update a payment
 
 ### `comments`
 * `POST api/:billId/comments/` - creates a new comment
