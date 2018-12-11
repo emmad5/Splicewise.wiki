@@ -27,6 +27,6 @@
 * `POST api/payments/` - creates a payment
 
 ### `comments`
-* `POST api/comments/` - creates a new comment
+* `POST api/:billId/comments/` - creates a new comment
 * `DELETE api/comments/:commentId` - removes a comment
-* `GET api/comments/` - show all comments for bill
+* `GET api/:billId/comments/` - show all comments for bill
