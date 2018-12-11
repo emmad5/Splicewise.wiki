@@ -1,4 +1,5 @@
 Welcome to the Splicewise wiki!
+
 [Splicewise Live](live)
 
 + [MVP list](mvp-list)
