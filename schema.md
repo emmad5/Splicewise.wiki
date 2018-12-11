@@ -37,6 +37,7 @@ column name|	data type|	details
 `created_at`|	datetime|	not null	
 `updated_at`|	datetime|	not null
 
+* creator_id references users
 * has_one creator
 * has_many payments, comments
 
