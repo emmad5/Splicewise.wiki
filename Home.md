@@ -1,6 +1,6 @@
 Welcome to the Splicewise wiki!
 
-[Splicewise Live](live)
+[Splicewise Live](https://splicewise.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
