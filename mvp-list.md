@@ -16,7 +16,7 @@
 
 ### 4. Bills (12/14-12/17 Two Days) - MAIN CRUD FEATURE
 * Users can add bills and request payments from friends
-* Users can split bills evenly, on percentages, or based on itemized cost
+* Users can split bills evenly
 * Users can update and delete bills
 * Bills have categories
 * Adequate styling
